@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+langgraph
+langchain-openai
+langchain-mcp-adapters
+mcp
+
+mcp-server-fetch

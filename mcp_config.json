@@ -1,0 +1,17 @@
+{
+  "filesystem": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": ["-y", "@modelcontextprotocol/server-filesystem", "./workspace"]
+  },
+  "fetch": {
+    "transport": "stdio",
+    "command": "python",
+    "args": ["-m", "mcp_server_fetch"]
+  },
+  "local_info": {
+    "transport": "stdio",
+    "command": "python",
+    "args": ["local_info_server.py"]
+  }
+}
